@@ -1,9 +1,9 @@
-- 👋 Hi, My name's Hamad and I'm from Toronto.
-- 👀 I’m interested in functional programming and cloud technologies.
-- 🌱 I’m currently learning advanced python.
-- 💞️ I’m looking to collaborate on any projects that can improve my skills and/or help the world.
+### Hi, I'm Hamad.
 
-<!---
-Hamad100/Hamad100 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I started on an IT help desk. Seven years later, I'm in cloud sales, and I've learned that customers don't buy cloud. They buy outcomes from people they trust.
+
+I also build small sales tools with AI. **Try them:** [hamad100.github.io/sales-demos](https://hamad100.github.io/sales-demos/)
+
+**Certified:** AWS Cloud Practitioner, AWS AI Practitioner, Claude Code (Anthropic Academy)
+
+**Let's talk:** [linkedin.com/in/hamadahmad447](https://www.linkedin.com/in/hamadahmad447/)
